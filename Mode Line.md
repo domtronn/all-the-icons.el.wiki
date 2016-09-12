@@ -1,5 +1,3 @@
-# Mode Line
-
 **All the Icons** is perfect for customising your mode
 line. Iconography and Icon Fonts and extremely good at conveying
 information without using too much space. 
