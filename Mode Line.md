@@ -12,6 +12,8 @@ own mode line.
 
 *N.B.* - You don't *need* Powerline to get icons in your Mode Line.
 
+![modeline-with-icons](modeline.png)
+
 ## Snippets
 
 #### Modified / Read Only
