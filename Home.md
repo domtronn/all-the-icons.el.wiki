@@ -9,7 +9,7 @@ like [Neotree](https://github.com/jaypei/emacs-neotree) &
 
 _Modifications & Patches to use **All the Icons** with the **Neotree** Package_
 
-![neotree-with-icons](neotree.png)
+[[neotree.png]]
 
 
 ## [[Mode Line|Mode Line]]
@@ -17,4 +17,4 @@ _Modifications & Patches to use **All the Icons** with the **Neotree** Package_
 _Modifications & Patches to use **All the Ions** to customise your
 **Mode Line**_
 
-![mode-line-with-icons](modeline.png)
+[[modeline.png]]
