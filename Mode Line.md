@@ -77,6 +77,38 @@ _i.e._ number of lines and characters marked.
                    'face `(:height 0.9))))))
 ``` 
 
+#### Version Control Icon
+
+This snippet displays information about the current buffers version
+control system. Currently, it only supports SVN & Git for including icons.
+
+```elisp
+
+(defun -custom-modeline-github-vc ()
+  (let ((branch (mapconcat 'concat (cdr (split-string vc-mode "[:-]")) "-")))
+    (concat
+     (propertize (format " %s" (all-the-icons-alltheicon "git")) 'face `(:height 1.2) 'display '(raise -0.1))
+     " · "
+     (propertize (format "%s" (all-the-icons-octicon "git-branch"))
+                 'face `(:height 1.3 :family ,(all-the-icons-octicon-family))
+                 'display '(raise -0.1))
+     (propertize (format " %s" branch) 'face `(:height 0.9)))))
+
+(defun -custom-modeline-svn-vc ()
+  (let ((revision (cadr (split-string vc-mode "-"))))
+    (concat
+     (propertize (format " %s" (all-the-icons-faicon "cloud")) 'face `(:height 1.2) 'display '(raise -0.1))
+     (propertize (format " · %s" revision) 'face `(:height 0.9)))))
+
+(defun custom-modeline-icon-vc ()
+  (when vc-mode
+    (cond
+      ((string-match "Git[:-]" vc-mode) (-custom-modeline-github-vc))
+      ((string-match "SVN-" vc-mode) (-custom-modeline-svn-vc))
+      (t (format "%s" vc-mode)))))
+``` 
+
+
 #### Flycheck Checker Information
 
 This snippet displays information about the results of running
@@ -196,6 +228,7 @@ mode line using them by setting `mode-line-format` to the following.
     (custom-modeline-modified)
     (custom-modeline-window-number)
     (custom-modeline-mode-icon)
+    (custom-modeline-icon-vc)
     (custom-modeline-region-info)
     (custom-modeline-flycheck-status)
     (custom-modeline-suntime)
