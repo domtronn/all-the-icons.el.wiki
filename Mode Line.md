@@ -18,7 +18,7 @@ own mode line.
 
 <!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-generate-toc again -->
 **Table of Contents**
- - [Window Numbers](#modified-or-read-only)
+ - [Modified or Read Only](#modified-or-read-only)
  - [Window Numbers](#window-numbers)
  - [Mode Icon](#mode-icon)
  - [Region Marking](#region-marking)
