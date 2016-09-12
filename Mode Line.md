@@ -16,7 +16,20 @@ own mode line.
 
 ## Snippets
 
-#### Modified / Read Only
+<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-generate-toc again -->
+**Table of Contents**
+ - [Window Numbers](#modified-or-read-only)
+ - [Window Numbers](#window-numbers)
+ - [Mode Icon](#mode-icon)
+ - [Region Marking](#region-marking)
+ - [Version Control Icon](#version-control-icon)
+ - [Flycheck Checker Information](#flycheck-checker-information)
+ - [Number of Packages to Update](#number-of-packages-to-update)
+ - [Weather Summary](#weather-summary)
+ - [Time with an Icon Clock](#time-with-an-icon-clock)
+<!-- markdown-toc end -->
+
+#### Modified or Read Only
 
 This snippet displays a chain icon when the current file is saved, a
 broken chain when it is modified and a pad lock when the file is read only.
