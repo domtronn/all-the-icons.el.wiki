@@ -103,3 +103,5 @@ want to disable this, you can set `all-the-icons-color-icons` to nil
 ```elisp
 (setq all-the-icons-color-icons nil)
 ```
+
+[▲ back to top](#patching-the-functions)
