@@ -254,4 +254,4 @@ mode line, I know the above won't look quite right but it's a start!
 I'd be happy to help if you have any questions of how I got my mode
 line to look the way that it does. So feel free to [raise an issue](https://github.com/domtronn/all-the-icons.el/issues/new)
 
-[▲ back to top](#snippets)
+[▲ back to top](#wiki-content)

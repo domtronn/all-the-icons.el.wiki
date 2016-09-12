@@ -104,4 +104,4 @@ want to disable this, you can set `all-the-icons-color-icons` to nil
 (setq all-the-icons-color-icons nil)
 ```
 
-[▲ back to top](#patching-the-functions)
+[▲ back to top](#wiki-content)
