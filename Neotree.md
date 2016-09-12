@@ -1,5 +1,3 @@
-# Neotree
-
 ![neotree-with-icons](neotree.png)
 
 This page contains a couple of patches that you can use to get File
