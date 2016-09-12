@@ -1,3 +1,5 @@
+![modeline-with-icons](modeline.png)
+
 **All the Icons** is perfect for customising your mode
 line. Iconography and Icon Fonts and extremely good at conveying
 information without using too much space. 
@@ -11,8 +13,6 @@ that should still serve well as inspiration for how to customise your
 own mode line.
 
 *N.B.* - You don't *need* Powerline to get icons in your Mode Line.
-
-![modeline-with-icons](modeline.png)
 
 ## Snippets
 
