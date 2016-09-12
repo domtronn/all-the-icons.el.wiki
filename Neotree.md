@@ -75,9 +75,10 @@ through the file name _(or `node`)_ in both cases.
 
 ### Loading the patches
 
-You want to make sure that these patches are applied _after_
-**Neotree** has loaded, _or_, you could edit your local copy's source
-_(but that interferes with updates and stuff...)_.
+You want to do one of the following
+- Make sure that these patches are applied _after_
+**Neotree** has loaded,
+- Edit your local copy of **Neotree** source file _(but that interferes with updates and stuff...)_.
 
 I use [`use-package`](https://github.com/jwiegley/use-package) which
 allows you to manage your package dependencies much better! It allows
@@ -86,7 +87,7 @@ _i.e._
 
 ```elisp
 (use-package neotree
-  :after 
+  :after
   ;; Load the above patches
   )
 ```
@@ -102,5 +103,3 @@ want to disable this, you can set `all-the-icons-color-icons` to nil
 ```elisp
 (setq all-the-icons-color-icons nil)
 ```
-
-
