@@ -1,6 +1,6 @@
 # ⚠️ Deprecation Warning!
 
-_ This patch is no longer needed, `all-the-icons` is now supported by `NeoTree` on its own. Just install both packages and then set your `NeoTree` theme to `'icons` _
+_This patch is no longer needed, `all-the-icons` is now supported by `NeoTree` on its own. Just install both packages and then set your `NeoTree` theme to `'icons`_
 
 ![neotree-with-icons](neotree.png)
 
