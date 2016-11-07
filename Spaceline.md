@@ -6,9 +6,6 @@
 <b><a href="#future">Future</a></b>
 </p>
 
-<br>
-
-
 **All the Icons** can be used to enrich the visual representation of
 your Mode Line using [Spaceline](https://github.com/TheBB/spaceline). 
 
