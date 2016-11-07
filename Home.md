@@ -12,6 +12,15 @@ _Modifications & Patches to use **All the Icons** with the **Neotree** Package_
 [[neotree.png]]
 
 
+## [[Spaceline|Spaceline]]
+
+_A fully (although initial) implementation of my Mode Line
+in
+[Spaceline](https://github.com/TheBB/spaceline/blob/master/spaceline.el). I
+have personally switched to using Spaceline myself and have managed to
+fix the colouring of separators from the sRGB/RGB transition of Emacs
+24 to 25!_
+
 ## [[Mode Line|Mode Line]]
 
 _Modifications & Patches to use **All the Ions** to customise your
