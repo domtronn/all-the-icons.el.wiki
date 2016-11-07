@@ -15,8 +15,7 @@ you can just add in these
 
 ## Code
 
-The package code can be [downloaded directly here](spaceline-all-the-icons.el), or
-you can save the code from below somewhere in your load path as `spaceline-all-the-icons.el`.
+The package code can be saved from the code below somewhere in your load path as `spaceline-all-the-icons.el`.
 
 ```elisp
 ;;; spaceline-all-the-icons.el --- Custom install for all the icons Spaceline
