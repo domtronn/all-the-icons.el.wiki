@@ -5,7 +5,7 @@ inside your own packages or to update the look of popular packages
 like [Neotree](https://github.com/jaypei/emacs-neotree) &
 [Powerline](https://github.com/milkypostman/powerline).
 
-## [[Neotree|Neotree]]
+## [[Neotree _(Now supported Natively)_|Neotree]]
 
 _Modifications & Patches to use **All the Icons** with the **Neotree** Package_
 
