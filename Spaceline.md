@@ -18,7 +18,7 @@ you can just add in these
 
 ## Code
 
-The package code can be [downloaded directly here](spaceline.el), or
+The package code can be [downloaded directly here](spaceline-all-the-icons.el), or
 you can save the code from below somewhere in your load path as `spaceline-all-the-icons.el`.
 
 ```elisp
