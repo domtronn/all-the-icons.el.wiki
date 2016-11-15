@@ -13,9 +13,9 @@ _Modifications & Patches to use **All the Icons** with the **Neotree** Package_
 
 ## [Dired](https://github.com/jtbm37/all-the-icons-dired)
 
-_An add on to enable icons when using `dired-mode`. 
+_An add on to enable icons when using `dired-mode`._
 
-Can be installed using `M-x package-install all-the-icons-dired`_ 
+_Can be installed using `M-x package-install all-the-icons-dired`_ 
 
 [[https://raw.githubusercontent.com/jtbm37/all-the-icons-dired/master/logo.png]]
 
