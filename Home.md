@@ -5,12 +5,19 @@ inside your own packages or to update the look of popular packages
 like [Neotree](https://github.com/jaypei/emacs-neotree) &
 [Powerline](https://github.com/milkypostman/powerline).
 
-## [[Neotree _(Now supported Natively)_|Neotree]]
+## [[Neotree (Now supported Natively)|Neotree]]
 
 _Modifications & Patches to use **All the Icons** with the **Neotree** Package_
 
 [[neotree.png]]
 
+## [Dired](https://github.com/jtbm37/all-the-icons-dired)
+
+_An add on to enable icons when using `dired-mode`._
+
+_Can be installed using `M-x package-install all-the-icons-dired`_ 
+
+[[https://raw.githubusercontent.com/jtbm37/all-the-icons-dired/master/logo.png]]
 
 ## [[Spaceline|Spaceline]]
 
