@@ -30,7 +30,7 @@ fix the colouring of separators from the sRGB/RGB transition of Emacs
 
 ## [[Mode Line|Mode Line]]
 
-_Modifications & Patches to use **All the Ions** to customise your
+_Modifications & Patches to use **All the Icons** to customise your
 **Mode Line**_
 
 [[modeline.png]]
